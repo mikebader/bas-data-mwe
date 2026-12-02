@@ -7,4 +7,4 @@ text: |
 intent: Measure respondent's receipt of public benefits (SSDI)
 concept: demographic_information
 universe: all_respondents
-responses: yes
+responses: yes_no_2
