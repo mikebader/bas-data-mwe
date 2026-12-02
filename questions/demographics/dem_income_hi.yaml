@@ -6,4 +6,4 @@ variant_of:
 intent: Measure respondent's income (high)
 concept: demographic_information
 universe: all_respondents
-responses: income_hi
+responses: dem_income_hi
