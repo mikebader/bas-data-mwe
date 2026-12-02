@@ -4,5 +4,5 @@ text: In the past 12 months, how often has your household been late on monthly h
 intent: Measure respondent's housing security
 concept: demographic_information
 universe: all_respondents
-responses: housingpay
+responses: dem_houslate
 source: Adapted from DMACS freq_late_housing_d15

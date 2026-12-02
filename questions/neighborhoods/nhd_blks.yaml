@@ -4,5 +4,5 @@ text: How many blocks are in the area that you think of as your neighborhood?
 intent: Measure perceived size of R's neighborhood
 concept: neighborhoods
 universe: all_respondents
-responses: nhdblocks
+responses: nhd_blks
 instruction: select_one
