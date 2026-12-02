@@ -4,4 +4,4 @@ text: In general, would you describe your political views as...
 intent: Measure respondent's political ideology
 concept: demographic_information
 universe: all_respondents
-responses: ideology
+responses: dem_ideo
