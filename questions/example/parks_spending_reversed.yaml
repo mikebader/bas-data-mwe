@@ -4,7 +4,7 @@ text: Would you support the city spending more on parks, even if it meant higher
 intent: Measures support for parks spending traded against taxes; the other half of the response-order experiment, options shown in reverse.
 concept: parks_spending_support
 universe: all_respondents
-responses: support4_reversed
+responses: stronglyoppose_stronglysupport_4
 instruction: select_one
 variant_of:
   parks_spending: response-order experiment, options shown in reverse
