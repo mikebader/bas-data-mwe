@@ -4,4 +4,4 @@ text: Do you personally think of yourself as...
 intent: Measure respondent's sexuality
 concept: demographic_information
 universe: all_respondents
-responses: sexuality
+responses: dem_sexlty

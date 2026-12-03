@@ -4,4 +4,4 @@ text: What is your religious preference?
 intent: Measure respondent's religion
 concept: demographic_information
 universe: all_respondents
-responses: reli_desc
+responses: dem_religion
